@@ -1,0 +1,11 @@
+{
+  "name": "learn-sfml",
+  "version": "1.0.0",
+  "description": "OpenGL project using GLFW, GLAD, and fmt libraries for modern C++ development",
+  "dependencies": [
+    {
+      "name": "sfml",
+      "$comment": "Cross-platform library for OpenGL window creation and input handling"
+    }
+  ]
+}
